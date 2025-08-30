@@ -1,4 +1,4 @@
-# CSE-366 Assignment 2: Image Classification with Model Interpretability
+ Image Classification App with Model Interpretability
 
 This project implements an image classification application using various deep learning models. Users can upload an image and select from several available models (CNN, VGG16, DenseNet121, EfficientNetB0) for prediction. Additionally, the application provides model interpretability features such as Grad-CAM, Grad-CAM++, Eigen-CAM, Ablation-CAM, and LIME for better understanding of the model's predictions.
 
